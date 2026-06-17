@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+websockets
+python-dotenv
+httpx
+
+# Cloud SDKs — install only what you use:
+# pip install google-cloud-logging      # GCP
+# pip install boto3                     # AWS
+# pip install azure-monitor-query azure-identity  # Azure
